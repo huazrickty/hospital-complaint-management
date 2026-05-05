@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(npx create-vite@latest . --template react)",
+      "Bash(npx --yes create-vite@latest . --template react)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(node -e \"require\\('./node_modules/firebase/messaging'\\)\")",
+      "Bash(npx vite *)",
+      "Bash(node -e \"require\\('nodemailer'\\); console.log\\('nodemailer OK'\\)\")",
+      "Bash(firebase deploy *)",
+      "Bash(node scripts/resize-icons.mjs)",
+      "Read(//c/Users/hgame/**)"
+    ]
+  }
+}
